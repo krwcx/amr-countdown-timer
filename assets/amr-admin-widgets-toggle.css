@@ -1,0 +1,16 @@
+/*
+    Countdown Timer - per-widget Enabled/Disabled toggle styles.
+*/
+
+.amr-admin-page-widgets-list-item-actions-toggle.is-disabled {
+    color: #d63638;
+}
+
+.amr-admin-page-widgets-list-item-actions-toggle.is-disabled svg {
+    fill: #d63638;
+}
+
+.amr-admin-page-widgets-list-item-actions-toggle.is-loading {
+    opacity: 0.5;
+    pointer-events: none;
+}

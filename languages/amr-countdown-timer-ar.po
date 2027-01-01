@@ -1,0 +1,292 @@
+# Copyright (C) 2026 Amr Ali
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Amr Countdown Timer 0.0.1\n"
+"Last-Translator: Amr Ali\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-05 12:00+0000\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"X-Domain: amr-countdown-timer\n"
+
+
+#. Plugin URI of the plugin
+#: amr-countdown-timer.php
+msgid "https://nourpotion.com/"
+msgstr "https://nourpotion.com/"
+
+#. Author of the plugin
+#: amr-countdown-timer.php
+msgid "Amr Ali"
+msgstr "عمرو علي"
+
+#. Author URI of the plugin
+#: amr-countdown-timer.php
+msgid "https://github.com/amr3li"
+msgstr "https://github.com/amr3li"
+
+#: core/includes/templates/page-widgets.php:20
+msgid "Actions"
+msgstr "إجراءات"
+
+#: core/includes/templates/page-edit-widget.php:41
+msgid "Adjust settings"
+msgstr "عدّل الإعدادات"
+
+#: core/includes/templates/page-preferences.php:100
+msgid "Admin"
+msgstr "أدمن"
+
+#. Plugin Name of the plugin
+#: amr-countdown-timer.php:106
+msgid "Amr Countdown Timer"
+msgstr "Amr Countdown Timer"
+
+#: core/includes/widgets-api.php:25
+msgid "An MySQL error occurred while adding new widget."
+msgstr "حصل خطأ في MySQL وانت بتضيف ودجت جديد."
+
+#: core/includes/templates/page-preferences.php:102
+msgid "Author"
+msgstr "المؤلف"
+
+#: core/includes/templates/page-error.php:12
+msgid "Back to Home"
+msgstr "ارجع للرئيسية"
+
+#: core/includes/templates/page-edit-widget.php:12
+msgid "Back to list"
+msgstr "ارجع للقائمة"
+
+#: core/includes/templates/page-edit-widget.php:62
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: amr-countdown-timer.php:98
+msgid "Countdown Timer"
+msgstr "عداد تنازلي"
+
+#: assets/amr-block.js:11
+msgid "Create new widget"
+msgstr "اعمل ودجت جديد"
+
+#: core/includes/templates/page-widgets.php:101
+#: core/includes/widget.php:57
+msgid "Create the first one."
+msgstr "اعمل الأول."
+
+#. Description of the plugin
+#: amr-countdown-timer.php:99
+#: assets/amr-block.js:11
+msgid "Create various counters and timers to stimulate purchasing on your website"
+msgstr "اعمل عدادات ومؤقتات مختلفة تحفّز الشراء على موقعك"
+
+#: core/includes/templates/page-welcome.php:13
+#: core/includes/templates/page-widgets.php:9
+msgid "Create widget"
+msgstr "اعمل ودجت"
+
+#: assets/amr-block.js:11
+#: core/includes/templates/page-edit-widget.php:15
+msgid "Create Widget"
+msgstr "اعمل ودجت"
+
+#: core/includes/templates/page-widgets.php:11
+msgid "Create, edit or remove your widgets. Use their shortcodes to insert them into the required place."
+msgstr "اعمل ودجتاتك أو عدّلها أو احذفها. استخدم الشورت كود بتاعها عشان تحطها"
+" في المكان المطلوب."
+
+#: core/includes/templates/page-preferences.php:20
+msgid "Custom CSS"
+msgstr "CSS مخصص"
+
+#: core/includes/templates/page-preferences.php:54
+msgid "Custom JavaScript"
+msgstr "JavaScript مخصص"
+
+#: core/includes/templates/page-preferences.php:41
+#: core/includes/templates/page-preferences.php:75
+msgid "Done!"
+msgstr "تم!"
+
+#: core/includes/templates/page-widgets.php:65
+msgid "Duplicate"
+msgstr "انسخ"
+
+#: core/includes/templates/page-widgets.php:55
+msgid "Edit"
+msgstr "عدّل"
+
+#: assets/amr-block.js:11
+#: core/includes/templates/page-edit-widget.php:17
+msgid "Edit Widget"
+msgstr "عدّل الودجت"
+
+#: core/includes/templates/page-preferences.php:101
+msgid "Editor"
+msgstr "محرر"
+
+#: core/includes/templates/page-widgets.php:74
+msgid "Enabled"
+msgstr "مفعّل"
+
+#: core/includes/templates/page-preferences.php:93
+msgid "Here you can set the minimal permissions role that can access the plugin."
+msgstr "هنا تقدر تحدد أقل دور صلاحيات يقدر يوصل للإضافة."
+
+#: core/includes/templates/page-preferences.php:58
+msgid "Here you can set the plugin's custom javascript code. The code will be added to each page with the widget."
+msgstr "هنا تقدر تحدد كود الجافاسكريبت المخصص بتاع الإضافة. الكود هيضاف لكل"
+" صفحة فيها الودجت."
+
+#: core/includes/templates/page-preferences.php:24
+msgid "Here you can set the plugin's custom styles. The code will be added to each page with the widget."
+msgstr "هنا تقدر تحدد الأنماط المخصصة بتاع الإضافة. الكود هيضاف لكل صفحة"
+" فيها الودجت."
+
+#: core/includes/widgets-api.php:24
+msgid "Incoming data is invalid."
+msgstr "البيانات اللي جاية غير صالحة."
+
+#: core/includes/templates/page-widgets.php:19
+msgid "Last updated"
+msgstr "آخر تحديث"
+
+#: assets/amr-block.js:11
+msgid "Let's create your first widget!"
+msgstr "يلا نعمل أول ودجت عندك!"
+
+#: core/includes/templates/page-welcome.php:10
+msgid "Let’s create your first widget!"
+msgstr "يلا نعمل أول ودجت عندك!"
+
+#: core/amr-plugin.php:401
+msgid "More plugins by Amr"
+msgstr "إضافات تانية من عمرو"
+
+#: core/includes/templates/page-widgets.php:17
+msgid "Name"
+msgstr "الاسم"
+
+#: core/includes/templates/page-edit-widget.php:19
+msgid "Name your widget, adjust settings and save it. You will see the shortcode of your new widget in the widgets list. You can copy-paste it to the required place of your website."
+msgstr "سمّي الودجت بتاعك، واظبط الإعدادات واحفظه. هتلاقي الشورت كود بتاع"
+" الودجت الجديد في قائمة الودجتات، وتقدر تنسخه وتحطه في المكان اللي عايزه"
+" في موقعك."
+
+#: core/includes/templates/page-edit-widget.php:33
+msgid "Name your widget. The name will be displayed only in your admin panel."
+msgstr "سمّي الودجت. الاسم هيظهر بس في لوحة التحكم بتاعتك."
+
+#: assets/amr-block.js:11
+msgid "No widgets yet"
+msgstr "لسه مفيش ودجتات"
+
+#: core/includes/widget.php:56
+msgid "No widgets yet."
+msgstr "لسه مفيش ودجتات."
+
+#: core/includes/templates/page-error.php:6
+msgid "Oops, something went wrong"
+msgstr "أوبس، حصلت حاجة غلط"
+
+#: core/includes/widgets-api.php:23
+msgid "Parameter \"id\" is required."
+msgstr "الباراميتر \"id\" مطلوب."
+
+#: core/includes/admin.php:331
+#: core/includes/templates/page-preferences.php:7
+msgid "Preferences"
+msgstr "الإعدادات"
+
+#: core/includes/templates/page-widgets.php:86
+msgid "Remove"
+msgstr "حذف"
+
+#: core/includes/templates/page-widgets.php:91
+msgid "Restore it"
+msgstr "رجّعه"
+
+#: core/includes/templates/page-edit-widget.php:45
+#: core/includes/templates/page-preferences.php:35
+#: core/includes/templates/page-preferences.php:69
+msgid "Save"
+msgstr "احفظ"
+
+#: core/includes/templates/page-edit-widget.php:60
+msgid "Save and Exit"
+msgstr "احفظ واخرج"
+
+#: core/includes/vc-element.php:49
+msgid "Select a widget "
+msgstr "اختار ودجت "
+
+#: core/includes/widget.php:46
+msgid "Select a widget:"
+msgstr "اختار ودجت:"
+
+#: core/amr-plugin.php:400
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: core/includes/templates/page-widgets.php:18
+msgid "Shortcode"
+msgstr "شورت كود"
+
+#: core/includes/admin.php:300
+msgid "The file can not be overwritten. Please check the file permissions."
+msgstr "الملف مش ممكن يتكتب عليه. لو سمحت راجع صلاحيات الملف."
+
+#: core/includes/templates/page-widgets.php:90
+msgid "The widget has been removed."
+msgstr "الودجت اتشال."
+
+#: core/includes/templates/page-widgets.php:100
+msgid "There is no any widget yet."
+msgstr "لسه مفيش أي ودجت."
+
+#: core/includes/templates/page-preferences.php:10
+msgid "These settings will be applied to each widget of the plugin."
+msgstr "الإعدادات دي هتطبق على كل ودجت في الإضافة."
+
+#: core/includes/templates/page-error.php:9
+msgid "Unfortunately, there is no such page."
+msgstr "للأسف، مفيش صفحة بالشكل ده."
+
+#: core/includes/templates/header.php:15
+msgid "Version %s"
+msgstr "الإصدار %s"
+
+#: core/includes/templates/page-welcome.php:6
+msgid "Welcome to %s"
+msgstr "أهلاً بك في %s"
+
+#: core/includes/templates/page-preferences.php:89
+msgid "Who can access the plugin"
+msgstr "مين يقدر يوصل للإضافة"
+
+#: core/includes/templates/page-edit-widget.php:27
+msgid "Widget name"
+msgstr "اسم الودجت"
+
+#: core/includes/widgets-api.php:22
+msgid "Widget with the specified id doesnt exist."
+msgstr "مفيش ودجت بالمعرّف ده."
+
+#: core/includes/admin.php:322
+#: core/includes/templates/page-widgets.php:7
+msgid "Widgets"
+msgstr "الودجتات"
+
+#: core/includes/vc-element.php:55
+msgid "You can manage the widgets on the <a href=\"%1$s\" target=\"_blank\">plugin's settings page</a>."
+msgstr "تقدر تدير الودجتات من <a href=\"%1$s\" target=\"_blank\">صفحة "
+"إعدادات الإضافة</a>."
+
+#: core/includes/widget.php:48
+msgid "— Select —"
+msgstr "— اختار —"
